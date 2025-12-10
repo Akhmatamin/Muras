@@ -1,0 +1,47 @@
+body {
+  background: #f0f0f0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+#map {
+  width: 1000px;
+  height: 500px;
+  margin: 20px auto;
+  background: url("map_outline.png") no-repeat center;
+  background-size: contain;
+  position: relative;
+  border: 3px solid #ccc;
+  border-radius: 10px;
+}
+
+.piece {
+  position: absolute;
+  cursor: grab;
+  transition: transform 0.15s, opacity 0.2s;
+}
+
+.piece:active {
+  transform: scale(1.18);
+}
+
+.correct {
+  box-shadow: 0 0 10px #00ff00;
+}
+
+.hidden {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+
+  background: linear-gradient(145deg, #eef4ff, #dce7ff, #cbdcff);
+
+  background-attachment: fixed;
+}
+
